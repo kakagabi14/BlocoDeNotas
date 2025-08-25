@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloco de Notas</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <main class="container">
+        <header>
+            <img src="https://www.sp.senai.br/images/senai.svg" alt="Logo do SENAI" class="logo">
+            <h1>Bloco de Notas Avançado</h1>
+            <p class="creditos">Feito por: Kauany Gabrieli Ribeiro Cavatoni & Vinicius Feliciano Barbosa.</p>
+        </header>
+
+        <fieldset>
+            <legend>Anotação Permanente (salva no localStorage)</legend>
+
+            <div class="Local">
+                <textarea name="anotacaoLocal" id="anotacaoLocal" cols="30" rows="10"
+                    placeholder="Digite sua anotação principal aqui..."></textarea>
+            </div>
+            <p class="contador"></p>
+            <button id="botao-limpar-local" class="btn">Limpar</button>
+        </fieldset>
+
+        <fieldset>
+            <legend>Rascunho da Sessão (salvo no sessionStorage)</legend>
+
+            <div class="Sessao">
+                <textarea name="anotacaoSessao" id="anotacaoSessao" cols="30" rows="10"
+                    placeholder="Esse texto será perdido se fechar a aba..."></textarea>
+            </div>
+            <button id="botao-limpar-sessao" class="btn">Limpar</button>
+        </fieldset>
+
+        <button id="botao-exportar" class="btn">Exportar Anotação Permanente (.txt)</button>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
